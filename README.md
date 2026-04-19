@@ -4,6 +4,11 @@
 
 We present an application of fine-tuning and knowledge distillation for large language models targeting GPT2 and Qwen. It supports supervised fine-tuning (SFT) and knowledge distillation (KD) techniques for training models like GPT-2 and Qwen on Python code datasets.
 
+## Project Documents
+
+- [Report.pdf](./Report.pdf): full project report and write-up.
+- [poster.pdf](./poster.pdf): poster version of the project summary.
+
 ## Dataset
 - Bugnet
 Reference: https://github.com/alexjercan/bug-detection
